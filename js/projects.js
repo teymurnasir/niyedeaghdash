@@ -35,7 +35,7 @@
         ...sections,
         el('figure', null, [
           el('img', { src: IMAGE_DIR + project.image, alt: project.imageAlt, loading: 'lazy' }),
-          el('figcaption', { text: 'Hesabatdan: ' + project.imageAlt }),
+          el('figcaption', { text: 'Plandan: ' + project.imageAlt }),
         ]),
       ]),
     );

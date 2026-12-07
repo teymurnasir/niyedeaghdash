@@ -19,7 +19,7 @@
   const RING_KM = [25, 50, 75];
 
   const HERO_STATS = [
-    { v: '107,6', u: 'min', l: 'nəfər əhali (2025)' },
+    { v: '108,1', u: 'min', l: 'nəfər əhali (2025)' },
     { v: '1 023', u: 'km²', l: 'ərazi' },
     { v: '7', u: 'region', l: 'ilə həmsərhəd' },
     { v: '525,9', u: 'mln ₼', l: 'məhsul buraxılışı (2025)' },

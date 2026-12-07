@@ -1,14 +1,14 @@
-/* 01 — Ağdaş haqqında. Source: report sections I, II, IV, V and 11.9–11.10. */
+/* 01 — Ağdaş haqqında. Source: Strateji İnkişaf Planı (2027–2031), sections I, II, IV, V and 12.10. */
 (function () {
   'use strict';
 
-  const DSK = 'Dövlət Statistika Komitəsi (2025) və müəllif hesablamaları';
+  const DSK = 'Dövlət Statistika Komitəsinin məlumatları əsasında';
 
   window.Agdash.content.push({
     id: 'haqqinda',
     kicker: 'Rayonla tanışlıq',
     title: 'Ağdaş haqqında',
-    intro: 'Qədim İpək Yolu üzərində, respublikanın mərkəzində yerləşən Ağdaş zəngin mədəni irsə, güclü aqrar ənənələrə və 107,6 min nəfərlik əhaliyə malik rayondur.',
+    intro: 'Qədim İpək Yolu üzərində, respublikanın mərkəzində yerləşən Ağdaş zəngin mədəni irsə, güclü aqrar ənənələrə və 108,1 min nəfərlik əhaliyə malik rayondur.',
     subs: [
       {
         id: 'haqqinda-cografi-movqe',
@@ -38,25 +38,25 @@
         id: 'haqqinda-ehali',
         title: 'Əhali və insan kapitalı',
         blocks: [
-          { t: 'lead', text: 'Ağdaş 107,6 min nəfərlə Mərkəzi Aranda əhali sayına, 24,5 min nəfərlə gənclərin sayına görə dördüncü mövqedədir. Rayonun əsas üstünlüyü geniş əhali və gənc insan kapitalı bazasıdır.' },
+          { t: 'lead', text: 'Ağdaş 108,1 min nəfərlə Mərkəzi Aranda əhali sayına, 24,4 min nəfərlə gənclərin sayına görə dördüncü mövqedədir. Rayonun əsas üstünlüyü geniş əhali və gənc insan kapitalı bazasıdır.' },
           { t: 'stats', items: [
-            { v: '107,6', u: 'min', l: 'əhali (2025)' },
+            { v: '108,1', u: 'min', l: 'əhali (2025)' },
             { v: '105', u: 'nəfər/km²', l: 'əhali sıxlığı' },
-            { v: '24,5', u: 'min', l: '14–29 yaşlı gənclər (22,8%)' },
-            { v: '72', u: 'kənd', l: 'və 1 şəhər, 1 şəhər tipli qəsəbə, 1 qəsəbə' },
+            { v: '24,4', u: 'min', l: '14–29 yaşlı gənclər (22,5%)' },
+            { v: '72', u: 'kənd', l: 'və 1 şəhər, 1 şəhər tipli qəsəbə, 2 qəsəbə' },
           ] },
           { t: 'bars', caption: 'Mərkəzi Aranın inzibati vahidləri üzrə əhali, 2025 (min nəfər)', source: DSK, items: [
             { l: 'Yevlax', v: 130.0 }, { l: 'Kürdəmir', v: 119.2 }, { l: 'Göyçay', v: 119.1 },
-            { l: 'Ağdaş', v: 107.6, hl: true }, { l: 'Mingəçevir', v: 103.1 }, { l: 'Ucar', v: 85.5 }, { l: 'Zərdab', v: 59.7 },
+            { l: 'Ağdaş', v: 108.1, hl: true }, { l: 'Mingəçevir', v: 103.1 }, { l: 'Ucar', v: 85.5 }, { l: 'Zərdab', v: 59.7 },
           ] },
           { t: 'table', caption: 'Şəhər və kənd əhalisinin dinamikası', head: ['Göstərici', '2015', '2025', 'Dəyişmə'], source: DSK, rows: [
-            ['Ümumi əhali, min nəfər', '105,5', '107,6', '+2,0%'],
+            ['Ümumi əhali, min nəfər', '105,5', '108,1', '+2,4%'],
             ['Şəhər əhalisi, min nəfər', '35,5', '34,3', '−3,4%'],
-            ['Kənd əhalisi, min nəfər', '70,0', '73,3', '+4,7%'],
-            ['Şəhər əhalisinin payı, faiz', '33,6', '31,9', '−1,8 f.b.'],
+            ['Kənd əhalisi, min nəfər', '70,0', '73,7', '+5,3%'],
+            ['Şəhər əhalisinin payı, faiz', '33,6', '31,8', '−1,8 f.b.'],
           ] },
-          { t: 'p', text: '2020–2025-ci illərdə Ağdaşda əhalinin orta illik artımı 0,69%-ə yüksələrək həm Mərkəzi Aranı (0,59%), həm də ölkəni (0,50%) üstələmişdir. Gənclərin 69,0%-i kənd yaşayış məntəqələrində yaşayır — buna görə aqrotexnologiya, qida emalı, logistika, elektron ticarət və məsafədən xidmətlərin kənd iqtisadiyyatına inteqrasiyası rayonun insan kapitalı siyasətinin əsas xəttidir.' },
-          { t: 'p', text: '15 və yuxarı yaşlı əhalinin 9,2%-i ali, 16,6%-i orta ixtisas və peşə, 70,2%-i tam və ümumi orta təhsilə malikdir. Əhalinin 49,9%-ni kişilər, 50,1%-ni qadınlar təşkil edir.' },
+          { t: 'p', text: '2020–2025-ci illərdə Ağdaşda əhalinin orta illik artımı 0,69%-ə yüksələrək həm Mərkəzi Aranı (0,59%), həm də ölkəni (0,50%) üstələmişdir. Gənclərin 68,8%-i kənd yaşayış məntəqələrində yaşayır — buna görə aqrotexnologiya, qida emalı, logistika, elektron ticarət və məsafədən xidmətlərin kənd iqtisadiyyatına inteqrasiyası rayonun insan kapitalı siyasətinin əsas xəttidir.' },
+          { t: 'p', text: '15 və yuxarı yaşlı əhalinin 9,2%-i ali, 16,6%-i orta ixtisas və peşə, 70,2%-i tam və ümumi orta təhsilə malikdir. Əhalinin 48,5%-ni kişilər, 51,5%-ni qadınlar təşkil edir.' },
         ],
       },
       {
@@ -75,7 +75,7 @@
             ['Ümumi məhsul buraxılışı', '4-cü'], ['Ticarət', '4-cü'], ['Tikinti', '6-cı'], ['İnformasiya və rabitə', '7-ci'],
           ] },
           { t: 'cards', title: 'Aqrar liderlik', items: [
-            { tag: '1-ci yer', title: 'Çəltik', text: 'Çəltik istehsalına görə ölkədə birinci yer; 35 kənddə 175 fermer təsərrüfatı 1 306 hektarda çəltik əkir.' },
+            { tag: '1-ci yer', title: 'Çəltik', text: 'Çəltik istehsalına görə ölkədə birinci yer; 2025-ci ildə 2 875,5 ton, Mərkəzi Aran istehsalının 32,8%-i; 35 kənddə 175 fermer təsərrüfatı 1 306 hektarda çəltik əkir.' },
             { tag: '2-ci yer', title: 'Alça', text: 'Alça istehsalına görə ölkədə ikinci yer — meyvə emalı üçün davamlı xammal bazası.' },
             { tag: '3-cü yer', title: 'Xurma', text: 'Xurma istehsalına görə ölkədə üçüncü yer.' },
             { tag: '4-cü yer', title: 'Heyva', text: 'Heyva istehsalına görə ölkədə dördüncü yer; “Heyva Yolu” aqroturizm brendinin əsası.' },
@@ -124,7 +124,7 @@
           ] },
           { t: 'p', text: 'Orta ixtisas və peşə təhsili üzrə göstəricilər ölkə səviyyəsindən yüksəkdir. Səpələnmiş kənd məskunlaşması üçün hesabatda mobil səhiyyə, telemedisina və distant məsləhət xidmətlərinin genişləndirilməsi tövsiyə olunur.' },
           { t: 'cards', title: 'Turizm resursları', items: [
-            { tag: 'Mədəni irs', title: '17 tarix-mədəniyyət abidəsi', text: 'XIX əsrə aid yaşayış evləri və məscidlər, Qarabəy karvansarayı, Bulaqotağı türbəsi, müqəddəs ziyarətgahlar.' },
+            { tag: 'Mədəni irs', title: '17 tarix-mədəniyyət abidəsi', text: 'Dövlət qeydiyyatındakı yerli əhəmiyyətli abidələr, tarixi Karvansaray kompleksi, islamın yayıldığı ilk illərə aid ziyarətgahlar və pirlər.' },
             { tag: 'Təbiət', title: 'Türyançay Dövlət Təbiət Qoruğu', text: 'Arid meşə landşaftı, Kür sahili tuqay meşələri — ekoturizm və maarifçi marşrutlar üçün.' },
             { tag: 'Aqroturizm', title: 'Canlı istehsal təcrübəsi', text: 'Çəltikçilik, baramaçılıq, bağçılıq və yerli mətbəx turist üçün real kənd həyatı təcrübəsidir.' },
             { tag: 'Xidmət bazası', title: 'İaşə sektoru böyüyür', text: 'İaşə dövriyyəsi 2015-ci ildəki 3,5 milyon manatdan 2024-cü ildə 5,25 milyon manata, subyektlərin sayı 192-dən 283-ə yüksəlmişdir.' },

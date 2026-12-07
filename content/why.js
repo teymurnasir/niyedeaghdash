@@ -31,7 +31,7 @@
         id: 'niye-resurslar',
         title: 'Təbii resurslar və aqrar potensial',
         blocks: [
-          { t: 'lead', text: 'Ağdaş kənd təsərrüfatı istehsalında Azərbaycanın lider rayonlarından biridir: çəltik istehsalına görə 1-ci, alça üzrə 2-ci, xurma üzrə 3-cü, heyva üzrə 4-cü yerdədir.' },
+          { t: 'lead', text: 'Ağdaş kənd təsərrüfatı istehsalında Azərbaycanın lider rayonlarından biridir: çəltik istehsalına görə 1-ci (2025-ci ildə 2 875,5 ton, Mərkəzi Aran istehsalının 32,8%-i), alça üzrə 2-ci, xurma üzrə 3-cü, heyva üzrə 4-cü yerdədir.' },
           { t: 'stats', items: [
             { v: '102,3', u: 'min ha', l: 'ümumi ərazi' },
             { v: '36 500', u: 'ha', l: 'əkin sahəsi (71,5%-i şoranlaşmayan)' },
@@ -48,20 +48,20 @@
         title: 'Əmək ehtiyatları və biznes imkanları',
         blocks: [
           { t: 'stats', items: [
-            { v: '24,5', u: 'min', l: 'gənc (14–29 yaş)' },
+            { v: '24,4', u: 'min', l: 'gənc (14–29 yaş)' },
             { v: '15 095', l: 'təsərrüfat subyekti' },
             { v: '87,7', u: '%', l: 'sənayedə özəl sektorun payı' },
             { v: '80', u: '%', l: 'investisiyalarda qeyri-dövlət kapitalının payı' },
           ] },
-          { t: 'p', text: 'Geniş aqrar baza, 24,5 min nəfərlik gənc əhali, özəl sektorun yüksək çəkisi və formalaşmış sahibkarlıq potensialı rayonun inkişaf bazasını yaradır. Orta ixtisas və peşə təhsilli əhalinin payı ölkə göstəricisindən yüksəkdir.' },
-          { t: 'table', caption: 'Risklərin qiymətləndirilməsi', head: ['Amil', 'Qiymət'], source: 'Hesabat, bölmə IX', rows: [
+          { t: 'p', text: 'Geniş aqrar baza, 24,4 min nəfərlik gənc əhali, özəl sektorun yüksək çəkisi və formalaşmış sahibkarlıq potensialı rayonun inkişaf bazasını yaradır. Orta ixtisas və peşə təhsilli əhalinin payı ölkə göstəricisindən yüksəkdir.' },
+          { t: 'table', caption: 'Risklərin qiymətləndirilməsi', head: ['Amil', 'Qiymət'], source: 'Strateji İnkişaf Planı, bölmə IX', rows: [
             ['İşçi qüvvəsinin mövcudluğu', 'Yüksək'],
             ['Siyasi sabitlik', 'Stabil'],
             ['Bazar riski', 'Aşağı–orta'],
             ['İnfrastruktur keyfiyyəti', 'Orta'],
             ['Tənzimləyici mühit', 'Yaxşılaşan'],
           ] },
-          { t: 'list', title: 'Hesabatda müəyyən edilmiş imkanlar', check: true, cols: true, items: [
+          { t: 'list', title: 'Planda müəyyən edilmiş imkanlar', check: true, cols: true, items: [
             'Aqrar-emal dəyər zəncirlərinin yaradılması', 'Soyuducu anbar və distribusiya', 'E-ticarət',
             'Peşə və rəqəmsal bacarıqlar', 'Sənaye və aqro-logistika infrastrukturu', 'Kənd və ekoturizm', 'Enerji və su səmərəliliyi',
           ] },

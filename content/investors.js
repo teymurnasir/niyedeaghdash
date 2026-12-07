@@ -22,10 +22,10 @@
           { t: 'cards', title: 'Əsas üstünlüklər', items: [
             { tag: 'Mövqe', title: 'Magistral yol qovşağında strateji mövqe', text: 'Yeddi rayonla sərhəd, dəmir yolu və şose əlaqəsi.' },
             { tag: 'Aqrar', title: 'Güclü kənd təsərrüfatı ənənəsi', text: 'Davamlı xammal bazası və üç suvarma mənbəyi.' },
-            { tag: 'Əmək', title: 'Mövcud işçi qüvvəsi', text: '24,5 min gənc; işçi qüvvəsinin mövcudluğu hesabatda “yüksək” qiymətləndirilir.' },
+            { tag: 'Əmək', title: 'Mövcud işçi qüvvəsi', text: '24,4 min gənc; işçi qüvvəsinin mövcudluğu hesabatda “yüksək” qiymətləndirilir.' },
             { tag: 'İnfrastruktur', title: 'Təkmilləşən infrastruktur', text: 'Dörd Dövlət Proqramı çərçivəsində yenilənmiş yol və kommunal şəbəkə.' },
           ] },
-          { t: 'table', caption: 'Tələb olunan investisiya həcmləri', head: ['Layihə miqyası', 'Həcm'], source: 'Hesabat, bölmə IX', rows: [
+          { t: 'table', caption: 'Tələb olunan investisiya həcmləri', head: ['Layihə miqyası', 'Həcm'], source: 'Strateji İnkişaf Planı, bölmə IX', rows: [
             ['Kiçik layihələr', '$100K – $500K'], ['Orta layihələr', '$500K – $2M'],
             ['Böyük layihələr', '$2M – $10M'], ['Strateji layihələr', '$10M+'],
           ] },
@@ -36,7 +36,7 @@
         title: 'Təşviq və dəstək imkanları',
         blocks: [
           { t: 'cards', items: [
-            { tag: 'Regional səviyyə', title: 'Rayon üzrə təşviqlər', text: ['Yeni investisiyalar üçün vergi tətilləri', 'Torpaq ayırma proqramları', 'İnfrastruktur dəstəyi', 'Sürətləndirilmiş lisenziyalaşdırma'] },
+            { tag: 'Regional səviyyə', title: 'Rayon üzrə təşviqlər', text: ['Yeni investisiyalar üçün vergi güzəştləri', 'Torpaq ayırma proqramları', 'İnfrastruktur dəstəyi', 'Sürətləndirilmiş lisenziyalaşdırma'] },
             { tag: 'Dövlət səviyyəsi', title: 'Ümumdövlət alətləri', text: ['İnvestisiya təşviqi sertifikatları', 'Gömrük rüsumu azadolmaları', 'ƏDV güzəştləri', 'Məşğulluq təşviqləri'] },
             { tag: 'Güzəştli kredit', title: 'Aşağı faizli proqramlar', text: ['KOB inkişaf kreditləri', 'Sənaye inkişaf kreditləri', 'Kənd təsərrüfatı maliyyələşdirməsi', 'İnnovasiya və ixrac maliyyələşdirməsi'] },
             { tag: 'Özəl kapital', title: 'Fondlar', text: ['Vençur kapitalı', 'Təsir (impact) investisiya fondları', 'Özəl investorlar'] },
@@ -78,9 +78,9 @@
           { t: 'cards', title: 'Hədəf investor qrupları', items: [
             { tag: 'Aqro-logistika', title: 'Logistika və soyuducu anbar operatorları', text: 'Paylanma, topdansatış və ixracyönümlü istehsalçılar üçün qovşaq.' },
             { tag: 'Qida sənayesi', title: 'Meyvə emalı və qida istehsalçıları', text: 'Şirə, konserv, quru meyvə, qablaşdırma; aqrar holdinqlər və aqropark operatorları.' },
-            { tag: 'Turizm', title: 'Qonaqlama və tədbir investorları', text: 'Butik və kənd otelləri, ferma evləri, glamping, festival və tədbir təşkilatçıları.' },
+            { tag: 'Turizm', title: 'Qonaqlama və tədbir investorları', text: 'Hotellər, butik və kənd otelləri, motellər, ferma və qonaq evləri; restoranlar, festival və tədbir təşkilatçıları.' },
           ] },
-          { t: 'list', title: 'Hesabatda tövsiyə olunan mexanizmlər', check: true, items: [
+          { t: 'list', title: 'Planda tövsiyə olunan mexanizmlər', check: true, items: [
             'Rayon investisiya ofisi və “bir pəncərə” investor xidməti',
             'Layihələr kataloqu, torpaq və obyekt məlumat bazası',
             'İnvestisiya məkanlarının mühəndis-kommunikasiya və logistika xəritəsi',
@@ -94,7 +94,7 @@
         id: 'investorlar-muraciet',
         title: 'Müraciət və əlaqə',
         blocks: [
-          { t: 'p', text: 'Hesabatda istinad edilən Ağdaş Rayon İcra Hakimiyyətinin rəsmi səhifələri:' },
+          { t: 'p', text: 'Planda istinad edilən Ağdaş Rayon İcra Hakimiyyətinin rəsmi səhifələri:' },
           { t: 'links', items: [
             { label: 'Ağdaş Rayon İcra Hakimiyyəti — rayon haqqında', href: 'https://agdash-ih.gov.az/az/rayon-haqqinda.html' },
             { label: 'Coğrafi mövqe', href: 'https://agdash-ih.gov.az/az/cografi-movqeyi.html' },
