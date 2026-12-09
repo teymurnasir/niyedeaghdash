@@ -1,7 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://niyeagdash.az/</loc>
     <lastmod>2026-12-09</lastmod>
+    <image:image><image:loc>https://niyeagdash.az/assets/img/og-image.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niyeagdash.az/assets/img/projects/senaye-mehellesi.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niyeagdash.az/assets/img/projects/turyancay.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niyeagdash.az/assets/img/projects/camisciliq.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niyeagdash.az/assets/img/projects/celtik.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niyeagdash.az/assets/img/projects/istixana.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niyeagdash.az/assets/img/projects/soyuducu-anbar.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niyeagdash.az/assets/img/projects/pavloniya.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niyeagdash.az/assets/img/projects/gunes-enerjisi.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niyeagdash.az/assets/img/projects/data-merkezi.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niyeagdash.az/assets/img/projects/turizm-model.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niyeagdash.az/assets/img/projects/bazar-yarmarka.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niyeagdash.az/assets/img/projects/tedaruk-merkezi.jpg</image:loc></image:image>
   </url>
 </urlset>
